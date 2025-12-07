@@ -1,0 +1,74 @@
+.preview {
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  overflow: hidden;
+  position: sticky;
+  bottom: 1rem;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.625rem 1rem;
+  background-color: #252525;
+  border-bottom: 1px solid #333;
+}
+
+.title {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.badge {
+  font-size: 0.6875rem;
+  font-weight: 500;
+  padding: 0.125rem 0.5rem;
+  background-color: var(--color-primary);
+  color: white;
+  border-radius: 4px;
+}
+
+.commandWrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1rem;
+}
+
+.command {
+  flex: 1;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.875rem;
+  color: #e5e5e5;
+  word-break: break-all;
+  line-height: 1.5;
+}
+
+.copyButton {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background-color: #333;
+  border: none;
+  border-radius: 6px;
+  color: #888;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.copyButton:hover {
+  background-color: #444;
+  color: #fff;
+}
+
+.copyButton:active {
+  transform: scale(0.95);
+}
